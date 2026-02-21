@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25036047082",
+    "project_id": "consultapp-56958",
+    "storage_bucket": "consultapp-56958.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25036047082:android:facdf5723eb9a2ea078d93",
+        "android_client_info": {
+          "package_name": "com.example.consult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe44j_eSxUV6IFRuhrGTlTENmoKlEvgbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

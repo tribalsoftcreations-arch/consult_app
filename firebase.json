@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "consultapp-56958",
+          "appId": "1:25036047082:android:facdf5723eb9a2ea078d93",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "consultapp-56958",
+          "configurations": {
+            "android": "1:25036047082:android:facdf5723eb9a2ea078d93",
+            "ios": "1:25036047082:ios:4a6b51e42638dc67078d93",
+            "web": "1:25036047082:web:bf5341a7a3e8b0c8078d93"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      
+      "predeploy": [
+        "npm --prefix ./functions run lint"
+      ]
+    }
+  ]
+}
